@@ -6,7 +6,7 @@ import {
   SystemProgram,
 } from "@solana/web3.js";
 import { Program, AnchorProvider, web3 } from "@coral-xyz/anchor";
-import idl from "../target/idl/crash_game.json" assert { type: "json" };
+import idl from "../../target/idl/crash_game.json" assert { type: "json" };
 
 export const PROGRAM_ID = new PublicKey(
   "CX9N85RmEnkFybbab3YTfQViUN4SvsTxrLy7Po2aWzGf"
